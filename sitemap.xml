@@ -1797,6 +1797,54 @@
          <lastmod>2026-12-18</lastmod>
     </url>
     <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/authentication/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/authorization/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/cli/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/client_config/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/configuration/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/export_import/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/gc/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/pynessie/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/security/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/spark-sql/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
+         <loc>https://projectnessie.org/nessie-0-110-2/trino/</loc>
+         <lastmod>2026-12-18</lastmod>
+    </url>
+    <url>
          <loc>https://projectnessie.org/nessie-0-79-0/</loc>
          <lastmod>2026-12-18</lastmod>
     </url>
